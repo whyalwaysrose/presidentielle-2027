@@ -66,10 +66,10 @@
    "candidat_2027": {
     "id": "GA",
     "nom": "Gabriel Attal",
-    "part": 0.06335,
-    "bas": 0.02018,
-    "haut": 0.16109,
-    "p_candidature": 0.84825,
+    "part": 0.04492,
+    "bas": 0.0157,
+    "haut": 0.10956,
+    "p_candidature": 0.84849,
     "autres": []
    },
    "id": "renaissance",
@@ -133,10 +133,10 @@
    "candidat_2027": {
     "id": "MLP",
     "nom": "Marine Le Pen",
-    "part": 0.33336,
-    "bas": 0.1998,
-    "haut": 0.49659,
-    "p_candidature": 0.98399,
+    "part": 0.30908,
+    "bas": 0.19538,
+    "haut": 0.45441,
+    "p_candidature": 0.9892,
     "autres": []
    },
    "id": "rn",
@@ -229,9 +229,9 @@
    "candidat_2027": {
     "id": "JLM",
     "nom": "Jean-Luc Mélenchon",
-    "part": 0.16142,
-    "bas": 0.07781,
-    "haut": 0.29316,
+    "part": 0.1661,
+    "bas": 0.08654,
+    "haut": 0.28267,
     "p_candidature": 1.0,
     "autres": []
    },
@@ -367,10 +367,10 @@
    "candidat_2027": {
     "id": "EZ",
     "nom": "Éric Zemmour",
-    "part": 0.03746,
-    "bas": 0.0192,
-    "haut": 0.07169,
-    "p_candidature": 0.95475,
+    "part": 0.03029,
+    "bas": 0.01654,
+    "haut": 0.05565,
+    "p_candidature": 0.97432,
     "autres": []
    },
    "id": "reconquete",
@@ -421,10 +421,10 @@
    "candidat_2027": {
     "id": "BR",
     "nom": "Bruno Retailleau",
-    "part": 0.0752,
-    "bas": 0.03651,
-    "haut": 0.1413,
-    "p_candidature": 0.99795,
+    "part": 0.0446,
+    "bas": 0.01607,
+    "haut": 0.11571,
+    "p_candidature": 0.86459,
     "autres": [
      "David Lisnard"
     ]
@@ -522,10 +522,10 @@
    "candidat_2027": {
     "id": "MT",
     "nom": "Marine Tondelier",
-    "part": 0.03482,
-    "bas": 0.01751,
-    "haut": 0.06712,
-    "p_candidature": 0.9118,
+    "part": 0.02392,
+    "bas": 0.01293,
+    "haut": 0.04393,
+    "p_candidature": 0.88569,
     "autres": []
    },
    "id": "ecologistes",
@@ -612,10 +612,10 @@
    "candidat_2027": {
     "id": "FRo",
     "nom": "Fabien Roussel",
-    "part": 0.01977,
-    "bas": 0.00497,
-    "haut": 0.06733,
-    "p_candidature": 0.95659,
+    "part": 0.02085,
+    "bas": 0.00571,
+    "haut": 0.06615,
+    "p_candidature": 0.97624,
     "autres": []
    },
    "id": "pcf",
@@ -699,10 +699,10 @@
    "candidat_2027": {
     "id": "NDA",
     "nom": "Nicolas Dupont-Aignan",
-    "part": 0.01863,
-    "bas": 0.00927,
-    "haut": 0.03708,
-    "p_candidature": 0.94506,
+    "part": 0.01962,
+    "bas": 0.01057,
+    "haut": 0.03612,
+    "p_candidature": 0.9827,
     "autres": []
    },
    "id": "dlf",
@@ -765,12 +765,12 @@
    "candidat_2027": {
     "id": "FH",
     "nom": "François Hollande",
-    "part": 0.03466,
-    "bas": 0.00768,
-    "haut": 0.0988,
-    "p_candidature": 0.19911,
+    "part": 0.0341,
+    "bas": 0.00874,
+    "haut": 0.09477,
+    "p_candidature": 0.0774,
     "autres": [
-     "Olivier Faure"
+     "Karim Bouamrane"
     ]
    },
    "id": "ps",
@@ -928,10 +928,10 @@
    "candidat_2027": {
     "id": "NA",
     "nom": "Nathalie Arthaud",
-    "part": 0.00726,
-    "bas": 0.00363,
-    "haut": 0.01441,
-    "p_candidature": 0.99254,
+    "part": 0.00663,
+    "bas": 0.00357,
+    "haut": 0.01226,
+    "p_candidature": 0.98762,
     "autres": []
    },
    "id": "lo",
@@ -1006,10 +1006,10 @@
    "candidat_2027": {
     "id": "EP",
     "nom": "Édouard Philippe",
-    "part": 0.13782,
-    "bas": 0.05841,
-    "haut": 0.26642,
-    "p_candidature": 0.84818,
+    "part": 0.09573,
+    "bas": 0.04198,
+    "haut": 0.18179,
+    "p_candidature": 0.8512,
     "autres": []
    },
    "id": "horizons",
@@ -1045,10 +1045,10 @@
    "candidat_2027": {
     "id": "RG",
     "nom": "Raphaël Glucksmann",
-    "part": 0.09256,
-    "bas": 0.04302,
-    "haut": 0.17467,
-    "p_candidature": 0.84934,
+    "part": 0.10254,
+    "bas": 0.0553,
+    "haut": 0.17821,
+    "p_candidature": 0.87675,
     "autres": []
    },
    "id": "place_publique",
