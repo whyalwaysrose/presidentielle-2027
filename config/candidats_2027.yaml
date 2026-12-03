@@ -102,6 +102,25 @@ candidats:
   SR:   { nom: "Sandrine Rousseau",       parti: "Les Écologistes",               bloc: ecologiste }
 
   # --- Centre / majorité sortante ----------------------------------------
+  # Appears from 2026-11-10, tested twice at a median 11%. No party upstream,
+  # and none is needed: a former finance minister under Sarkozy, IMF managing
+  # director and ECB president is a liberal centrist by any reading. The bloc
+  # is the least arguable thing about this candidacy.
+  CL:   { nom: "Christine Lagarde",       parti: "Sans étiquette",                bloc: centre }
+  # A JUDGEMENT, and the shakiest in this file. An Olympic judoka with no
+  # party and no published programme, tested in 11 fields from 2026-11-10 at a
+  # median 4% - too much to place carelessly. He is never an alternative to
+  # anyone: he co-occurs with the entire field, so the data says he is an
+  # addition rather than a substitution.
+  #
+  # Centre is where the evidence leans, weakly. Comparing November fields with
+  # and without him, the centre takes the heaviest PROPORTIONAL loss - Attal
+  # keeps 49% of his share and Philippe 71%, against Melenchon 94% and Le Pen
+  # 90%. That comparison is confounded, because the fields testing him also
+  # test Lagarde, who would depress the same two on her own. Treat this as the
+  # nearest fit on weak evidence, not a finding, and revisit it if he is still
+  # polling 4% once institutes test him in a field without her.
+  TR:   { nom: "Teddy Riner",             parti: "Sans étiquette",                bloc: centre }
   EP:   { nom: "Édouard Philippe",        parti: "Horizons",                      bloc: centre }
   GA:   { nom: "Gabriel Attal",           parti: "Renaissance",                   bloc: centre }
   EB:   { nom: "Élisabeth Borne",         parti: "Renaissance",                   bloc: centre }
@@ -145,6 +164,10 @@ candidats:
 
   # --- Souverainistes ------------------------------------------------------
   NDA:  { nom: "Nicolas Dupont-Aignan",   parti: "Debout la France",              bloc: souverainiste }
+  # Back from 2026-11-10 at about 1%, under the same id and the same bloc
+  # `config/candidats_2022.yaml` gives him: the UPR's founder, whose whole
+  # platform is leaving the EU. No judgement required.
+  FA:   { nom: "François Asselineau",     parti: "UPR",                           bloc: souverainiste }
   PdV:  { nom: "Philippe de Villiers",    parti: "Divers droite souverainiste",   bloc: souverainiste }
   # Independent, no party. Tested once, at 0.5%, by OpinionWay (2026-09-02/04)
   # in a survey he commissioned himself. The bloc is a JUDGEMENT, not a data
@@ -153,6 +176,13 @@ candidats:
   # system (candidator.fr). Souverainiste is the nearest fit. At half a point
   # the choice barely touches anyone else; revisit if he polls materially.
   SB:   { nom: "Sébastien Bonnal",        parti: "Indépendant",                   bloc: souverainiste }
+  # Tested twice, at 1.5% (Elabe, 2026-10-16) and 1% (IFOP, 2026-10-19), and
+  # upstream records no party for her. The bloc is a JUDGEMENT, like Bonnal's
+  # above: a journalist and essayist whose published line is republican
+  # sovereigntism - against federal Europe, for the nation state - which puts
+  # her nearest this bloc and not in Reconquete or the RN. At a point she
+  # barely touches anyone else; revisit if she polls materially.
+  NP:   { nom: "Natacha Polony",          parti: "Indépendante",                 bloc: souverainiste }
   # Appears only in four IFOP fields of December 2024, at 1-1.5%, which reached
   # the feed in the 2026-09-22 restructure. Same bloc as `config/candidats_2022.yaml`
   # gives him, and for the reason recorded there: a rural anti-system candidate

@@ -27,6 +27,12 @@ def setup():
     return cfg, roster, hyps, as_of
 
 
+def _rn_probabilities(cfg, roster, hyps, as_of) -> dict[str, float]:
+    ballot = build_ballot_model(hyps, cfg=cfg, roster=roster, as_of=as_of)
+    rn = [a for a in ballot.arbitrations if a.bloc == "rn"][0]
+    return dict(zip(rn.options, rn.probabilities, strict=True))
+
+
 def test_le_pen_and_bardella_are_an_arbitration(setup):
     """They have never been tested in the same field. If this stops holding,
     the RN is being modelled as able to run two candidates at once."""
@@ -62,15 +68,28 @@ def test_decay_tracks_the_regime_change_not_the_average(setup):
 def test_a_longer_half_life_averages_across_the_break(setup):
     """The complement of the test above: with a long half-life the estimate
     degrades towards the misleading average. This is what the config comment
-    claims, asserted rather than left as prose."""
+    claims, asserted rather than left as prose.
+
+    COMPARATIVE, because the absolute version expired. It used to assert the
+    slow estimate stayed below 0.70, which held while the regime change was
+    recent. Every month since 2026-07-07 adds polls testing only Le Pen, so
+    even a 400-day window drifts upward: 0.68 on the feed of 2026-10-08, 0.75
+    on 2026-11-05, which broke the daily run. The claim worth protecting was
+    never the number - it is that a long half-life pulls the estimate back
+    towards the average, and that survives however much time passes."""
     from dataclasses import replace
 
     cfg, roster, hyps, as_of = setup
-    slow = replace(cfg, field_=replace(cfg.field_, half_life_days=400.0))
-    ballot = build_ballot_model(hyps, cfg=slow, roster=roster, as_of=as_of)
-    rn = [a for a in ballot.arbitrations if a.bloc == "rn"][0]
-    p = dict(zip(rn.options, rn.probabilities, strict=True))
-    assert p["MLP"] < 0.7
+    slow_cfg = replace(cfg, field_=replace(cfg.field_, half_life_days=400.0))
+    slow = _rn_probabilities(slow_cfg, roster, hyps, as_of)["MLP"]
+    fast = _rn_probabilities(cfg, roster, hyps, as_of)["MLP"]
+    assert slow < fast, (
+        f"a 400-day half-life ({slow:.3f}) should sit below the configured "
+        f"{cfg.field_.half_life_days:g}-day one ({fast:.3f}), closer to the "
+        "average across the July 2026 break"
+    )
+    # ...and far enough below to be the point rather than a rounding artefact.
+    assert fast - slow > 0.10
 
 
 def test_philippe_and_attal_are_not_an_arbitration(setup):

@@ -190,6 +190,7 @@ def cmd_audit(args) -> int:
             suffix = "   [IGNORED: polling does not corroborate]" if name in ignored else ""
             print(f"  {line}{suffix}")
         print()
+        _print_near_threshold(cfg, roster, hyps, as_of, facts)
     print("Ballot arbitrations (mutually exclusive candidacies):")
     for a in ballot.arbitrations:
         opts = ", ".join(
@@ -212,6 +213,61 @@ def cmd_audit(args) -> int:
     _print_commission_coverage(cfg)
     _print_party_reviews()
     return 0
+
+
+def _print_near_threshold(cfg, roster, hyps, as_of, facts) -> None:
+    """Declared candidates sitting close to the corroboration line.
+
+    A WARNING, never a failure, for the same reason the party summaries are:
+    one candidate near an asserted line is a reason to look, not a reason to
+    stop publishing a forecast. It used to fail the test suite, which failed
+    the daily run, which left the site serving a month-old forecast while
+    Lisnard crossed the line on his own.
+
+    It fires most often on a DECLARATION YOUNGER THAN THE HALF-LIFE: 45 days
+    of decay still contain the polls taken before anyone had heard the
+    candidate was standing, so a real declaration reads as under-corroborated
+    on its way up. Villepin declared on 2026-11-20 and read 0.21 a fortnight
+    later while already being tested in a third of November's fields. Expect
+    this to fire repeatedly as the field forms, and to resolve itself most
+    times it does.
+
+    When it does NOT resolve - a candidate parked beside the line for weeks -
+    that is the case the line should not be deciding, and it belongs in
+    `field.overrides` with a source.
+    """
+    from .model.field import build_ballot_model
+
+    threshold = cfg.field_.declaration_corroboration
+    plain = build_ballot_model(hyps, cfg=cfg, roster=roster, as_of=as_of, facts=None)
+    pinned = set(cfg.field_.overrides or {})
+
+    near = []
+    for cid, value in (facts or {}).items():
+        if value <= 0 or cid in pinned:
+            continue
+        p = plain.independent.get(cid)
+        if p is None:
+            for arb in plain.arbitrations:
+                if cid in arb.options:
+                    p = arb.probabilities[arb.options.index(cid)]
+                    break
+        if p is not None and abs(p - threshold) < NEAR_THRESHOLD_BAND:
+            near.append((roster.candidats[cid].nom, p))
+
+    if not near:
+        return
+    print(f"{len(near)} declared candidate(s) within {NEAR_THRESHOLD_BAND} of the "
+          f"{threshold} corroboration line - the line is deciding their place on "
+          "the ballot. Usually a declaration still being picked up; if one stays "
+          "here, settle it in field.overrides:")
+    for nom, p in sorted(near, key=lambda kv: -kv[1]):
+        print(f"  {nom} tested at {p:.2f}")
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        for nom, p in near:
+            print(f"::warning title=Candidate near the corroboration line::{nom} "
+                  f"tested at {p:.2f}, threshold {threshold}")
+    print()
 
 
 def _print_party_reviews() -> None:
@@ -330,6 +386,8 @@ RUNOFF_MAX_RHAT = 1.05
 RUNOFF_MIN_ESS = 200
 # Co-prime-ish stride, so retries land nowhere near each other.
 RUNOFF_SEED_STRIDE = 7919
+# How close to the corroboration threshold is close enough to mention.
+NEAR_THRESHOLD_BAND = 0.10
 
 
 def runoff_convergence(idata) -> tuple[float, float]:
