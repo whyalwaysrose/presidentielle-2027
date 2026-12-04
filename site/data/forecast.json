@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-03T08:51:38+00:00",
+ "generated_at": "2026-12-04T06:36:52+00:00",
  "as_of": "2026-11-30",
  "scenario": "modele",
  "model_fingerprint": "8374e7cbcd2c",
@@ -8,7 +8,7 @@
   "premier_tour": "2027-04-18",
   "second_tour": "2027-05-02",
   "cloture_candidatures": "2027-03-12",
-  "jours_restants": 136,
+  "jours_restants": 135,
   "field_is_known": false
  },
  "blocs": {
@@ -4097,7 +4097,8 @@
    "2026-09-09",
    "2026-09-10",
    "2026-09-29",
-   "2026-10-08"
+   "2026-10-08",
+   "2026-11-30"
   ],
   "series": {
    "MLP": [
@@ -4106,15 +4107,17 @@
     0.662,
     0.6053,
     0.5673,
-    0.6781
+    0.6781,
+    0.7143
    ],
-   "EP": [
-    0.1876,
-    0.1876,
-    0.1757,
-    0.2196,
-    0.2508,
-    0.1798
+   "DL": [
+    0.0,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.0001,
+    0.1183
    ],
    "JLM": [
     0.067,
@@ -4122,7 +4125,17 @@
     0.0606,
     0.0672,
     0.0749,
-    0.0759
+    0.0759,
+    0.0761
+   ],
+   "EP": [
+    0.1876,
+    0.1876,
+    0.1757,
+    0.2196,
+    0.2508,
+    0.1798,
+    0.0456
    ],
    "RG": [
     0.0668,
@@ -4130,68 +4143,42 @@
     0.0461,
     0.0485,
     0.041,
-    0.0346
-   ],
-   "GA": [
-    0.0391,
-    0.0392,
-    0.0392,
-    0.0431,
-    0.0551,
-    0.0231
+    0.0346,
+    0.0392
    ]
   },
   "noms": {
    "MLP": "Marine Le Pen",
-   "EP": "Édouard Philippe",
+   "DL": "David Lisnard",
    "JLM": "Jean-Luc Mélenchon",
-   "RG": "Raphaël Glucksmann",
-   "GA": "Gabriel Attal"
+   "EP": "Édouard Philippe",
+   "RG": "Raphaël Glucksmann"
   },
   "blocs": {
    "MLP": "rn",
-   "EP": "centre",
+   "DL": "droite",
    "JLM": "gauche_radicale",
-   "RG": "socialiste",
-   "GA": "centre"
+   "EP": "centre",
+   "RG": "socialiste"
   },
   "model_changed": true,
-  "n_runs": 61
+  "n_runs": 62
  },
  "changement": {
   "has_previous": true,
-  "previous_run": "20261104T132424Z.json",
-  "previous_as_of": "2026-10-08",
+  "previous_run": "20261203T085138Z.json",
+  "previous_as_of": "2026-11-30",
   "model_changed": false,
-  "new_surveys": 24,
-  "same_data": false,
-  "moves": [
-   {
-    "id": "EP",
-    "nom": "Édouard Philippe",
-    "p_win": 0.04562,
-    "delta": -0.1342
-   },
-   {
-    "id": "DL",
-    "nom": "David Lisnard",
-    "p_win": 0.11832,
-    "delta": 0.1183
-   },
-   {
-    "id": "MLP",
-    "nom": "Marine Le Pen",
-    "p_win": 0.71426,
-    "delta": 0.0362
-   }
-  ],
+  "new_surveys": 0,
+  "same_data": true,
+  "moves": [],
   "texte": {
-   "fr": "24 nouvelles enquêtes depuis la dernière mise à jour. Mouvements : Édouard Philippe −13 points, David Lisnard +12 points, Marine Le Pen +4 points.",
-   "en": "24 new surveys since the last update. Movement: Édouard Philippe −13 points, David Lisnard +12 points, Marine Le Pen +4 points."
+   "fr": "Aucun nouveau sondage depuis le 30 novembre 2026 : les écarts éventuels relèvent du bruit de simulation, pas de l'opinion.",
+   "en": "No new polls since 30 November 2026; any movement is simulation noise rather than opinion."
   }
  },
  "commentaire": {
-  "fr": "À 136 jours du premier tour, le modèle s'appuie sur 79 enquêtes (333 hypothèses de premier tour) publiées jusqu'au 30 novembre 2026. Marine Le Pen est le candidat le plus susceptible d'être élu (71 %), devant David Lisnard (12 %) et Jean-Luc Mélenchon (8 %). Se qualifier pour le second tour est une question distincte de le remporter : Marine Le Pen 97 %, Jean-Luc Mélenchon 58 %, David Lisnard 27 %. Le duel le plus probable oppose Jean-Luc Mélenchon à Marine Le Pen (55 % des simulations) ; Marine Le Pen l'emporte dans 87 % de ces cas. La composition du bulletin n'est pas encore fixée : les candidatures ne sont closes que le 12 mars 2027. Le modèle simule qui se présente au lieu de le supposer, et la probabilité d'être élu intègre donc celle de figurer sur le bulletin.",
-  "en": "With 136 days to the first round, the model uses 79 surveys (333 first-round hypotheses) published up to 30 November 2026. Marine Le Pen is the most likely winner (71%), ahead of David Lisnard (12%) and Jean-Luc Mélenchon (8%). Reaching the runoff is a separate question from winning it: Marine Le Pen 97%, Jean-Luc Mélenchon 58%, David Lisnard 27%. The most likely runoff is Jean-Luc Mélenchon against Marine Le Pen (55% of simulations), won by Marine Le Pen in 87% of those. The ballot is not yet settled - candidacies do not close until 12 March 2027. The model simulates who stands rather than assuming it, so a candidate's probability of winning includes the probability of being on the ballot at all."
+  "fr": "À 135 jours du premier tour, le modèle s'appuie sur 79 enquêtes (333 hypothèses de premier tour) publiées jusqu'au 30 novembre 2026. Marine Le Pen est le candidat le plus susceptible d'être élu (71 %), devant David Lisnard (12 %) et Jean-Luc Mélenchon (8 %). Se qualifier pour le second tour est une question distincte de le remporter : Marine Le Pen 97 %, Jean-Luc Mélenchon 58 %, David Lisnard 27 %. Le duel le plus probable oppose Jean-Luc Mélenchon à Marine Le Pen (55 % des simulations) ; Marine Le Pen l'emporte dans 87 % de ces cas. La composition du bulletin n'est pas encore fixée : les candidatures ne sont closes que le 12 mars 2027. Le modèle simule qui se présente au lieu de le supposer, et la probabilité d'être élu intègre donc celle de figurer sur le bulletin.",
+  "en": "With 135 days to the first round, the model uses 79 surveys (333 first-round hypotheses) published up to 30 November 2026. Marine Le Pen is the most likely winner (71%), ahead of David Lisnard (12%) and Jean-Luc Mélenchon (8%). Reaching the runoff is a separate question from winning it: Marine Le Pen 97%, Jean-Luc Mélenchon 58%, David Lisnard 27%. The most likely runoff is Jean-Luc Mélenchon against Marine Le Pen (55% of simulations), won by Marine Le Pen in 87% of those. The ballot is not yet settled - candidacies do not close until 12 March 2027. The model simulates who stands rather than assuming it, so a candidate's probability of winning includes the probability of being on the ballot at all."
  }
 }
