@@ -108,6 +108,26 @@ notices:
       own issue #251 `bug` rather than `avec-intentions-de-vote` and were
       right to. Read by hand 2026-11-04.
 
+  10364-pres-barometre-stature-presidentielle-v7-verian-10-novembre.pdf:
+    statut: pas_une_intention
+    note: >-
+      Verian's "stature presidentielle" battery again, vague 7 - the same
+      series and the same false positive as 10297 below. "Intention de vote
+      presidentielle 2027" is a CROSSTAB HEADER; the rows under it are each
+      personality's stature scores ventilated by vote intention, which is why
+      Melenchon reads 88/87/87/89. No first-round question anywhere in the
+      notice. This series runs monthly, so expect a vague 8. Read by hand
+      2026-12-07.
+
+  10386-pres-programmes-elabe-18-novembre.pdf:
+    statut: pas_une_intention
+    note: >-
+      Elabe on whether each candidate's programme is clear, credible and so
+      on. The classifier matched a METHODOLOGY NOTE, not a question: "la liste
+      des candidats testes a ete etablie sur la base des candidats ayant
+      recueilli 5% ou plus lors de notre derniere intention de vote". It cites
+      a previous poll to choose who to ask about. Read by hand 2026-12-07.
+
   10255-pres-csa-cnews-8-septembre.pdf:
     statut: pas_une_intention
     note: >-
