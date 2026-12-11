@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-10T21:52:30+00:00",
+ "generated_at": "2026-12-11T22:59:18+00:00",
  "as_of": "2026-11-30",
  "scenario": "modele",
  "model_fingerprint": "8374e7cbcd2c",
@@ -8,7 +8,7 @@
   "premier_tour": "2027-04-18",
   "second_tour": "2027-05-02",
   "cloture_candidatures": "2027-03-12",
-  "jours_restants": 129,
+  "jours_restants": 128,
   "field_is_known": false
  },
  "blocs": {
@@ -3264,8 +3264,8 @@
   "n_second_round_hypotheses": 122,
   "pinned_blocs": [],
   "couverture_commission": {
-   "derniere_notice": "2026-12-07",
-   "notices_examinees": 277,
+   "derniere_notice": "2026-12-10",
+   "notices_examinees": 281,
    "dans_le_flux": 71,
    "manquantes": [
     {
@@ -3282,6 +3282,11 @@
      "fichier": "10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf",
      "publiee": "2026-12-02",
      "extrait": "éférence que nous avons choisie pour le résultat publié des intentions de vote est le redressement sociodémographique + vote 4 personnes P"
+    },
+    {
+     "fichier": "10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf",
+     "publiee": "2026-12-04",
+     "extrait": "9 , 2 % et 20 , 8 % \\(plus ou moins 0 , 8 point\\) . ** base intentions de vote Hypothèse G . Attal, E . Philippe, B . Retailleau, D . Lisn"
     }
    ],
    "en_attente": [
@@ -3291,14 +3296,14 @@
      "extrait": "es rappels sont issus des précédentes vagues du baromètre « Intentions de vote à présidentielle » réalisées pour M 6 et RTL dans les mêmes"
     },
     {
-     "fichier": "10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf",
-     "publiee": "2026-12-04",
-     "extrait": "9 , 2 % et 20 , 8 % \\(plus ou moins 0 , 8 point\\) . ** base intentions de vote Hypothèse G . Attal, E . Philippe, B . Retailleau, D . Lisn"
-    },
-    {
      "fichier": "10419-pres-iv-odoxa-8-decembre.pdf",
      "publiee": "2026-12-07",
      "extrait": "Notice INTENTIONS DE VOTE DES FRANÇAIS SONDAGE RÉALISÉ PAR ODOXA POUR PUBLIC SENAT, L"
+    },
+    {
+     "fichier": "10423-pres-iv-ifop-lci-10-decembre.pdf",
+     "publiee": "2026-12-10",
+     "extrait": ", à la demande du commanditaire du projet. ans et plus. Les intentions de vote mesurent un rapport de force à un moment donné. Elles ne pe"
     }
    ],
    "lacunes_connues": [
@@ -4102,7 +4107,7 @@
     0.6053,
     0.5673,
     0.6781,
-    0.7143
+    0.7164
    ],
    "DL": [
     0.0,
@@ -4111,7 +4116,7 @@
     0.0001,
     0.0001,
     0.0001,
-    0.1183
+    0.1256
    ],
    "JLM": [
     0.067,
@@ -4120,7 +4125,7 @@
     0.0672,
     0.0749,
     0.0759,
-    0.0761
+    0.0714
    ],
    "EP": [
     0.1876,
@@ -4129,7 +4134,7 @@
     0.2196,
     0.2508,
     0.1798,
-    0.0456
+    0.0421
    ],
    "RG": [
     0.0668,
@@ -4138,7 +4143,7 @@
     0.0485,
     0.041,
     0.0346,
-    0.0392
+    0.0378
    ]
   },
   "noms": {
@@ -4156,11 +4161,11 @@
    "RG": "socialiste"
   },
   "model_changed": true,
-  "n_runs": 68
+  "n_runs": 69
  },
  "changement": {
   "has_previous": true,
-  "previous_run": "20261209T194040Z.json",
+  "previous_run": "20261210T215230Z.json",
   "previous_as_of": "2026-11-30",
   "model_changed": false,
   "new_surveys": 0,
@@ -4172,7 +4177,7 @@
   }
  },
  "commentaire": {
-  "fr": "À 129 jours du premier tour, le modèle s'appuie sur 79 enquêtes (333 hypothèses de premier tour) publiées jusqu'au 30 novembre 2026. Marine Le Pen est le candidat le plus susceptible d'être élu (72 %), devant David Lisnard (13 %) et Jean-Luc Mélenchon (7 %). Se qualifier pour le second tour est une question distincte de le remporter : Marine Le Pen 96 %, Jean-Luc Mélenchon 57 %, David Lisnard 28 %. Le duel le plus probable oppose Jean-Luc Mélenchon à Marine Le Pen (54 % des simulations) ; Marine Le Pen l'emporte dans 88 % de ces cas. La composition du bulletin n'est pas encore fixée : les candidatures ne sont closes que le 12 mars 2027. Le modèle simule qui se présente au lieu de le supposer, et la probabilité d'être élu intègre donc celle de figurer sur le bulletin.",
-  "en": "With 129 days to the first round, the model uses 79 surveys (333 first-round hypotheses) published up to 30 November 2026. Marine Le Pen is the most likely winner (72%), ahead of David Lisnard (13%) and Jean-Luc Mélenchon (7%). Reaching the runoff is a separate question from winning it: Marine Le Pen 96%, Jean-Luc Mélenchon 57%, David Lisnard 28%. The most likely runoff is Jean-Luc Mélenchon against Marine Le Pen (54% of simulations), won by Marine Le Pen in 88% of those. The ballot is not yet settled - candidacies do not close until 12 March 2027. The model simulates who stands rather than assuming it, so a candidate's probability of winning includes the probability of being on the ballot at all."
+  "fr": "À 128 jours du premier tour, le modèle s'appuie sur 79 enquêtes (333 hypothèses de premier tour) publiées jusqu'au 30 novembre 2026. Marine Le Pen est le candidat le plus susceptible d'être élu (72 %), devant David Lisnard (13 %) et Jean-Luc Mélenchon (7 %). Se qualifier pour le second tour est une question distincte de le remporter : Marine Le Pen 96 %, Jean-Luc Mélenchon 57 %, David Lisnard 28 %. Le duel le plus probable oppose Jean-Luc Mélenchon à Marine Le Pen (54 % des simulations) ; Marine Le Pen l'emporte dans 88 % de ces cas. La composition du bulletin n'est pas encore fixée : les candidatures ne sont closes que le 12 mars 2027. Le modèle simule qui se présente au lieu de le supposer, et la probabilité d'être élu intègre donc celle de figurer sur le bulletin.",
+  "en": "With 128 days to the first round, the model uses 79 surveys (333 first-round hypotheses) published up to 30 November 2026. Marine Le Pen is the most likely winner (72%), ahead of David Lisnard (13%) and Jean-Luc Mélenchon (7%). Reaching the runoff is a separate question from winning it: Marine Le Pen 96%, Jean-Luc Mélenchon 57%, David Lisnard 28%. The most likely runoff is Jean-Luc Mélenchon against Marine Le Pen (54% of simulations), won by Marine Le Pen in 88% of those. The ballot is not yet settled - candidacies do not close until 12 March 2027. The model simulates who stands rather than assuming it, so a candidate's probability of winning includes the probability of being on the ballot at all."
  }
 }
