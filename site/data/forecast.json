@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-29T14:49:10+00:00",
+ "generated_at": "2026-12-30T13:56:31+00:00",
  "as_of": "2026-12-17",
  "scenario": "modele",
  "model_fingerprint": "8374e7cbcd2c",
@@ -8,7 +8,7 @@
   "premier_tour": "2027-04-18",
   "second_tour": "2027-05-02",
   "cloture_candidatures": "2027-03-12",
-  "jours_restants": 110,
+  "jours_restants": 109,
   "field_is_known": false
  },
  "blocs": {
@@ -66,7 +66,7 @@
    "bloc": "rn",
    "p_standing": 0.99082,
    "p_qualify": 0.95421,
-   "p_win": 0.65909,
+   "p_win": 0.65856,
    "share": {
     "q05": 0.19069,
     "q25": 0.25134,
@@ -82,7 +82,7 @@
    "bloc": "droite",
    "p_standing": 0.84975,
    "p_qualify": 0.38391,
-   "p_win": 0.20613,
+   "p_win": 0.20666,
    "share": {
     "q05": 0.08896,
     "q25": 0.12826,
@@ -98,7 +98,7 @@
    "bloc": "gauche_radicale",
    "p_standing": 1.0,
    "p_qualify": 0.53255,
-   "p_win": 0.07189,
+   "p_win": 0.0715,
    "share": {
     "q05": 0.09219,
     "q25": 0.13412,
@@ -114,7 +114,7 @@
    "bloc": "socialiste",
    "p_standing": 0.91029,
    "p_qualify": 0.10611,
-   "p_win": 0.05158,
+   "p_win": 0.05192,
    "share": {
     "q05": 0.06324,
     "q25": 0.08891,
@@ -130,7 +130,7 @@
    "bloc": "centre",
    "p_standing": 0.8512,
    "p_qualify": 0.01663,
-   "p_win": 0.00909,
+   "p_win": 0.00915,
    "share": {
     "q05": 0.02882,
     "q25": 0.0489,
@@ -146,7 +146,7 @@
    "bloc": "droite",
    "p_standing": 0.8515,
    "p_qualify": 0.00387,
-   "p_win": 0.00103,
+   "p_win": 0.00101,
    "share": {
     "q05": 0.01217,
     "q25": 0.02194,
@@ -162,7 +162,7 @@
    "bloc": "centre",
    "p_standing": 0.84849,
    "p_qualify": 0.00151,
-   "p_win": 0.00088,
+   "p_win": 0.00084,
    "share": {
     "q05": 0.01406,
     "q25": 0.02585,
@@ -178,7 +178,7 @@
    "bloc": "centre",
    "p_standing": 0.01045,
    "p_qualify": 0.00026,
-   "p_win": 0.00016,
+   "p_win": 0.00017,
    "share": {
     "q05": 0.0253,
     "q25": 0.04323,
@@ -188,35 +188,35 @@
    }
   },
   {
-   "id": "FRo",
-   "nom": "Fabien Roussel",
-   "parti": "Parti communiste français",
-   "bloc": "gauche_radicale",
-   "p_standing": 0.98419,
-   "p_qualify": 0.00071,
-   "p_win": 0.0001,
-   "share": {
-    "q05": 0.00603,
-    "q25": 0.01242,
-    "q50": 0.0201,
-    "q75": 0.0319,
-    "q95": 0.0599
-   }
-  },
-  {
    "id": "FH",
    "nom": "François Hollande",
    "parti": "Parti socialiste",
    "bloc": "socialiste",
    "p_standing": 0.05961,
    "p_qualify": 0.00017,
-   "p_win": 7e-05,
+   "p_win": 9e-05,
    "share": {
     "q05": 0.00775,
     "q25": 0.01789,
     "q50": 0.03008,
     "q75": 0.04841,
     "q95": 0.08662
+   }
+  },
+  {
+   "id": "FRo",
+   "nom": "Fabien Roussel",
+   "parti": "Parti communiste français",
+   "bloc": "gauche_radicale",
+   "p_standing": 0.98419,
+   "p_qualify": 0.00071,
+   "p_win": 9e-05,
+   "share": {
+    "q05": 0.00603,
+    "q25": 0.01242,
+    "q50": 0.0201,
+    "q75": 0.0319,
+    "q95": 0.0599
    }
   },
   {
@@ -675,10 +675,10 @@
    "nom_a": "Jean-Luc Mélenchon",
    "nom_b": "Marine Le Pen",
    "p_matchup": 0.4921,
-   "p_a_wins": 0.13455,
+   "p_a_wins": 0.1342,
    "part_a": 0.40588,
-   "part_a_q05": 0.2765,
-   "part_a_q95": 0.54629
+   "part_a_q05": 0.27693,
+   "part_a_q95": 0.54623
   },
   {
    "a": "DL",
@@ -686,10 +686,10 @@
    "nom_a": "David Lisnard",
    "nom_b": "Marine Le Pen",
    "p_matchup": 0.34763,
-   "p_a_wins": 0.50831,
-   "part_a": 0.50194,
-   "part_a_q05": 0.35625,
-   "part_a_q95": 0.63798
+   "p_a_wins": 0.50917,
+   "part_a": 0.50201,
+   "part_a_q05": 0.35513,
+   "part_a_q95": 0.63692
   },
   {
    "a": "MLP",
@@ -697,10 +697,10 @@
    "nom_a": "Marine Le Pen",
    "nom_b": "Raphaël Glucksmann",
    "p_matchup": 0.09391,
-   "p_a_wins": 0.54506,
-   "part_a": 0.50844,
-   "part_a_q05": 0.3807,
-   "part_a_q95": 0.64231
+   "p_a_wins": 0.54146,
+   "part_a": 0.50831,
+   "part_a_q05": 0.38027,
+   "part_a_q95": 0.64121
   },
   {
    "a": "DL",
@@ -708,10 +708,10 @@
    "nom_a": "David Lisnard",
    "nom_b": "Jean-Luc Mélenchon",
    "p_matchup": 0.03112,
-   "p_a_wins": 0.87871,
-   "part_a": 0.57722,
-   "part_a_q05": 0.46401,
-   "part_a_q95": 0.67182
+   "p_a_wins": 0.88594,
+   "part_a": 0.57689,
+   "part_a_q05": 0.46359,
+   "part_a_q95": 0.67124
   },
   {
    "a": "EP",
@@ -719,10 +719,10 @@
    "nom_a": "Édouard Philippe",
    "nom_b": "Marine Le Pen",
    "p_matchup": 0.0147,
-   "p_a_wins": 0.52126,
-   "part_a": 0.50979,
-   "part_a_q05": 0.3671,
-   "part_a_q95": 0.64171
+   "p_a_wins": 0.52806,
+   "part_a": 0.5081,
+   "part_a_q05": 0.36875,
+   "part_a_q95": 0.64324
   },
   {
    "a": "JLM",
@@ -730,10 +730,10 @@
    "nom_a": "Jean-Luc Mélenchon",
    "nom_b": "Raphaël Glucksmann",
    "p_matchup": 0.00765,
-   "p_a_wins": 0.19444,
-   "part_a": 0.44488,
-   "part_a_q05": 0.34224,
-   "part_a_q95": 0.56898
+   "p_a_wins": 0.19608,
+   "part_a": 0.44303,
+   "part_a_q05": 0.34341,
+   "part_a_q95": 0.56706
   }
  ],
  "ballot": {
@@ -3480,10 +3480,10 @@
    "reconquete": 0.332,
    "rn": 0.335
   },
-  "delta_front_republicain": 0.113,
+  "delta_front_republicain": 0.11,
   "n_transferts_2022": 43,
   "n_duels_2024": 317,
-  "delta_legislatif": 0.617,
+  "delta_legislatif": 0.626,
   "gamma_legislatif_ratio": 0.615,
   "candidacy_facts": [
    "Bernard Cazeneuve: declared 2026-07-16 -> at least 85%",
@@ -3520,16 +3520,16 @@
   ],
   "runoff_fit": {
    "mae_points": 1.99,
-   "bias_points": -0.24,
+   "bias_points": -0.23,
    "worst_matchup": "Édouard Philippe vs Jordan Bardella",
-   "worst_error_points": -8.28,
+   "worst_error_points": -8.27,
    "max_rhat": 1.0,
-   "min_ess_bulk": 1416,
+   "min_ess_bulk": 1220,
    "tentatives": [
     {
      "seed": 20270419,
      "rhat": 1.0,
-     "ess": 1416
+     "ess": 1220
     }
    ]
   },
@@ -3543,8 +3543,8 @@
   "n_second_round_hypotheses": 151,
   "pinned_blocs": [],
   "couverture_commission": {
-   "derniere_notice": "2026-12-21",
-   "notices_examinees": 300,
+   "derniere_notice": "2026-12-24",
+   "notices_examinees": 303,
    "dans_le_flux": 82,
    "manquantes": [
     {
@@ -3604,11 +3604,11 @@
      "nom_a": "David Lisnard",
      "nom_b": "Marine Le Pen",
      "p_duel": 0.34763,
-     "part_modele_a": 0.50194,
+     "part_modele_a": 0.50201,
      "part_sondages_a": 0.4925,
      "n_sondages": 10,
-     "ecart_a": 0.00944,
-     "ecart_rn": -0.00944
+     "ecart_a": 0.00951,
+     "ecart_rn": -0.00951
     },
     {
      "a": "MLP",
@@ -3616,11 +3616,11 @@
      "nom_a": "Marine Le Pen",
      "nom_b": "Raphaël Glucksmann",
      "p_duel": 0.09391,
-     "part_modele_a": 0.50844,
+     "part_modele_a": 0.50831,
      "part_sondages_a": 0.56605,
      "n_sondages": 19,
-     "ecart_a": -0.05761,
-     "ecart_rn": -0.05761
+     "ecart_a": -0.05774,
+     "ecart_rn": -0.05774
     },
     {
      "a": "DL",
@@ -3628,7 +3628,7 @@
      "nom_a": "David Lisnard",
      "nom_b": "Jean-Luc Mélenchon",
      "p_duel": 0.03112,
-     "part_modele_a": 0.57722,
+     "part_modele_a": 0.57689,
      "part_sondages_a": null,
      "n_sondages": 0,
      "ecart_a": null,
@@ -3650,7 +3650,7 @@
      "bloc": "rn",
      "p_standing": 1.0,
      "p_qualify": 0.9606,
-     "p_win": 0.65748,
+     "p_win": 0.65761,
      "share": {
       "q05": 0.19114,
       "q25": 0.25053,
@@ -3666,7 +3666,7 @@
      "bloc": "droite",
      "p_standing": 1.0,
      "p_qualify": 0.43191,
-     "p_win": 0.22901,
+     "p_win": 0.22876,
      "share": {
       "q05": 0.08858,
       "q25": 0.12767,
@@ -3682,7 +3682,7 @@
      "bloc": "gauche_radicale",
      "p_standing": 1.0,
      "p_qualify": 0.49706,
-     "p_win": 0.06067,
+     "p_win": 0.06076,
      "share": {
       "q05": 0.09156,
       "q25": 0.13297,
@@ -3698,7 +3698,7 @@
      "bloc": "socialiste",
      "p_standing": 1.0,
      "p_qualify": 0.10616,
-     "p_win": 0.05084,
+     "p_win": 0.05089,
      "share": {
       "q05": 0.06585,
       "q25": 0.09049,
@@ -3714,7 +3714,7 @@
      "bloc": "centre",
      "p_standing": 1.0,
      "p_qualify": 0.00316,
-     "p_win": 0.00172,
+     "p_win": 0.00171,
      "share": {
       "q05": 0.02221,
       "q25": 0.03671,
@@ -3730,7 +3730,7 @@
      "bloc": "droite",
      "p_standing": 1.0,
      "p_qualify": 0.00063,
-     "p_win": 0.00017,
+     "p_win": 0.00016,
      "share": {
       "q05": 0.01186,
       "q25": 0.02064,
@@ -3859,7 +3859,7 @@
      "nom_a": "Jean-Luc Mélenchon",
      "nom_b": "Marine Le Pen",
      "p_matchup": 0.46194,
-     "p_a_wins": 0.12345
+     "p_a_wins": 0.12388
     },
     {
      "a": "DL",
@@ -3867,7 +3867,7 @@
      "nom_a": "David Lisnard",
      "nom_b": "Marine Le Pen",
      "p_matchup": 0.39819,
-     "p_a_wins": 0.50325
+     "p_a_wins": 0.50234
     },
     {
      "a": "MLP",
@@ -3875,7 +3875,7 @@
      "nom_a": "Marine Le Pen",
      "nom_b": "Raphaël Glucksmann",
      "p_matchup": 0.09648,
-     "p_a_wins": 0.54483
+     "p_a_wins": 0.54431
     },
     {
      "a": "DL",
@@ -3883,7 +3883,7 @@
      "nom_a": "David Lisnard",
      "nom_b": "Jean-Luc Mélenchon",
      "p_matchup": 0.02949,
-     "p_a_wins": 0.89996
+     "p_a_wins": 0.90335
     },
     {
      "a": "JLM",
@@ -3891,7 +3891,7 @@
      "nom_a": "Jean-Luc Mélenchon",
      "nom_b": "Raphaël Glucksmann",
      "p_matchup": 0.00547,
-     "p_a_wins": 0.12329
+     "p_a_wins": 0.121
     }
    ],
    "id": "sans_philippe",
@@ -3924,7 +3924,7 @@
      "bloc": "rn",
      "p_standing": 1.0,
      "p_qualify": 0.95652,
-     "p_win": 0.64253,
+     "p_win": 0.64446,
      "share": {
       "q05": 0.18583,
       "q25": 0.24547,
@@ -3940,7 +3940,7 @@
      "bloc": "droite",
      "p_standing": 1.0,
      "p_qualify": 0.4265,
-     "p_win": 0.23051,
+     "p_win": 0.22984,
      "share": {
       "q05": 0.08653,
       "q25": 0.12443,
@@ -3956,7 +3956,7 @@
      "bloc": "gauche_radicale",
      "p_standing": 1.0,
      "p_qualify": 0.48974,
-     "p_win": 0.06164,
+     "p_win": 0.0607,
      "share": {
       "q05": 0.08984,
       "q25": 0.13033,
@@ -3972,7 +3972,7 @@
      "bloc": "socialiste",
      "p_standing": 1.0,
      "p_qualify": 0.1049,
-     "p_win": 0.0522,
+     "p_win": 0.05209,
      "share": {
       "q05": 0.06497,
       "q25": 0.08895,
@@ -3988,7 +3988,7 @@
      "bloc": "centre",
      "p_standing": 1.0,
      "p_qualify": 0.02134,
-     "p_win": 0.01293,
+     "p_win": 0.01269,
      "share": {
       "q05": 0.03574,
       "q25": 0.05671,
@@ -4020,7 +4020,7 @@
      "bloc": "gauche_radicale",
      "p_standing": 1.0,
      "p_qualify": 0.00046,
-     "p_win": 5e-05,
+     "p_win": 7e-05,
      "share": {
       "q05": 0.00587,
       "q25": 0.012,
@@ -4133,7 +4133,7 @@
      "nom_a": "Jean-Luc Mélenchon",
      "nom_b": "Marine Le Pen",
      "p_matchup": 0.45208,
-     "p_a_wins": 0.1278
+     "p_a_wins": 0.12592
     },
     {
      "a": "DL",
@@ -4141,7 +4141,7 @@
      "nom_a": "David Lisnard",
      "nom_b": "Marine Le Pen",
      "p_matchup": 0.38969,
-     "p_a_wins": 0.51288
+     "p_a_wins": 0.51079
     },
     {
      "a": "MLP",
@@ -4149,7 +4149,7 @@
      "nom_a": "Marine Le Pen",
      "nom_b": "Raphaël Glucksmann",
      "p_matchup": 0.09445,
-     "p_a_wins": 0.52567
+     "p_a_wins": 0.52594
     },
     {
      "a": "DL",
@@ -4157,7 +4157,7 @@
      "nom_a": "David Lisnard",
      "nom_b": "Jean-Luc Mélenchon",
      "p_matchup": 0.03111,
-     "p_a_wins": 0.90036
+     "p_a_wins": 0.90197
     },
     {
      "a": "EP",
@@ -4165,7 +4165,7 @@
      "nom_a": "Édouard Philippe",
      "nom_b": "Marine Le Pen",
      "p_matchup": 0.01939,
-     "p_a_wins": 0.58736
+     "p_a_wins": 0.57382
     },
     {
      "a": "JLM",
@@ -4206,7 +4206,7 @@
      "bloc": "rn",
      "p_standing": 1.0,
      "p_qualify": 0.95946,
-     "p_win": 0.78827,
+     "p_win": 0.78878,
      "share": {
       "q05": 0.21924,
       "q25": 0.28519,
@@ -4222,7 +4222,7 @@
      "bloc": "droite",
      "p_standing": 1.0,
      "p_qualify": 0.4186,
-     "p_win": 0.18309,
+     "p_win": 0.18291,
      "share": {
       "q05": 0.10009,
       "q25": 0.14454,
@@ -4238,7 +4238,7 @@
      "bloc": "gauche_radicale",
      "p_standing": 1.0,
      "p_qualify": 0.6082,
-     "p_win": 0.02319,
+     "p_win": 0.02287,
      "share": {
       "q05": 0.12381,
       "q25": 0.16752,
@@ -4286,7 +4286,7 @@
      "bloc": "droite",
      "p_standing": 1.0,
      "p_qualify": 0.00054,
-     "p_win": 0.00013,
+     "p_win": 0.00011,
      "share": {
       "q05": 0.01342,
       "q25": 0.0234,
@@ -4367,7 +4367,7 @@
      "nom_a": "Jean-Luc Mélenchon",
      "nom_b": "Marine Le Pen",
      "p_matchup": 0.5682,
-     "p_a_wins": 0.03689
+     "p_a_wins": 0.03658
     },
     {
      "a": "DL",
@@ -4375,7 +4375,7 @@
      "nom_a": "David Lisnard",
      "nom_b": "Marine Le Pen",
      "p_matchup": 0.37867,
-     "p_a_wins": 0.38427
+     "p_a_wins": 0.38348
     },
     {
      "a": "DL",
@@ -4383,7 +4383,7 @@
      "nom_a": "David Lisnard",
      "nom_b": "Jean-Luc Mélenchon",
      "p_matchup": 0.03939,
-     "p_a_wins": 0.94414
+     "p_a_wins": 0.94764
     },
     {
      "a": "EP",
@@ -4391,7 +4391,7 @@
      "nom_a": "Édouard Philippe",
      "nom_b": "Marine Le Pen",
      "p_matchup": 0.01125,
-     "p_a_wins": 0.38889
+     "p_a_wins": 0.38778
     }
    ],
    "id": "gauche_unie",
@@ -4531,11 +4531,11 @@
    "EP": "centre"
   },
   "model_changed": true,
-  "n_runs": 87
+  "n_runs": 88
  },
  "changement": {
   "has_previous": true,
-  "previous_run": "20261228T154453Z.json",
+  "previous_run": "20261229T144910Z.json",
   "previous_as_of": "2026-12-17",
   "model_changed": false,
   "new_surveys": 0,
@@ -4547,7 +4547,7 @@
   }
  },
  "commentaire": {
-  "fr": "À 110 jours du premier tour, le modèle s'appuie sur 89 enquêtes (375 hypothèses de premier tour) publiées jusqu'au 17 décembre 2026. Marine Le Pen est le candidat le plus susceptible d'être élu (66 %), devant David Lisnard (21 %) et Jean-Luc Mélenchon (7 %). Se qualifier pour le second tour est une question distincte de le remporter : Marine Le Pen 95 %, Jean-Luc Mélenchon 53 %, David Lisnard 38 %. Le duel le plus probable oppose Jean-Luc Mélenchon à Marine Le Pen (49 % des simulations) ; Marine Le Pen l'emporte dans 87 % de ces cas. La composition du bulletin n'est pas encore fixée : les candidatures ne sont closes que le 12 mars 2027. Le modèle simule qui se présente au lieu de le supposer, et la probabilité d'être élu intègre donc celle de figurer sur le bulletin.",
-  "en": "With 110 days to the first round, the model uses 89 surveys (375 first-round hypotheses) published up to 17 December 2026. Marine Le Pen is the most likely winner (66%), ahead of David Lisnard (21%) and Jean-Luc Mélenchon (7%). Reaching the runoff is a separate question from winning it: Marine Le Pen 95%, Jean-Luc Mélenchon 53%, David Lisnard 38%. The most likely runoff is Jean-Luc Mélenchon against Marine Le Pen (49% of simulations), won by Marine Le Pen in 87% of those. The ballot is not yet settled - candidacies do not close until 12 March 2027. The model simulates who stands rather than assuming it, so a candidate's probability of winning includes the probability of being on the ballot at all."
+  "fr": "À 109 jours du premier tour, le modèle s'appuie sur 89 enquêtes (375 hypothèses de premier tour) publiées jusqu'au 17 décembre 2026. Marine Le Pen est le candidat le plus susceptible d'être élu (66 %), devant David Lisnard (21 %) et Jean-Luc Mélenchon (7 %). Se qualifier pour le second tour est une question distincte de le remporter : Marine Le Pen 95 %, Jean-Luc Mélenchon 53 %, David Lisnard 38 %. Le duel le plus probable oppose Jean-Luc Mélenchon à Marine Le Pen (49 % des simulations) ; Marine Le Pen l'emporte dans 87 % de ces cas. La composition du bulletin n'est pas encore fixée : les candidatures ne sont closes que le 12 mars 2027. Le modèle simule qui se présente au lieu de le supposer, et la probabilité d'être élu intègre donc celle de figurer sur le bulletin.",
+  "en": "With 109 days to the first round, the model uses 89 surveys (375 first-round hypotheses) published up to 17 December 2026. Marine Le Pen is the most likely winner (66%), ahead of David Lisnard (21%) and Jean-Luc Mélenchon (7%). Reaching the runoff is a separate question from winning it: Marine Le Pen 95%, Jean-Luc Mélenchon 53%, David Lisnard 38%. The most likely runoff is Jean-Luc Mélenchon against Marine Le Pen (49% of simulations), won by Marine Le Pen in 87% of those. The ballot is not yet settled - candidacies do not close until 12 March 2027. The model simulates who stands rather than assuming it, so a candidate's probability of winning includes the probability of being on the ballot at all."
  }
 }
